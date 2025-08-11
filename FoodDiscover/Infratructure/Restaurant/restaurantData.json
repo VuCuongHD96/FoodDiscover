@@ -1,0 +1,342 @@
+[
+  {
+    "restaurantID": "RES001",
+    "name": "Pho Hanoi Delight",
+    "address": "123 Nguyen Hue, District 1",
+    "description": "Authentic Northern Vietnamese cuisine with a modern twist, offering rich pho broths and fresh herbs. Enjoy traditional recipes blended with innovative flavors in a cozy setting. Savor the taste of Hanoi with every bite, served with a smile. Perfect for food lovers seeking a unique dining experience. Located in the heart of District 1, this gem combines heritage and creativity.",
+    "menuIDList": ["FOOD1", "FOOD17", "FOOD24"],
+    "imageString": "https://content.phocafe.co.uk/wp-content/uploads/2024/10/Baker-Street-scaled.jpg",
+    "rate": 1.3,
+    "reviewers": 45,
+    "visitors": [423, 567, 321, 789, 456, 234, 678],
+    "location": {
+      "latitude": 10.775843,
+      "longitude": 106.701755
+    },
+    "video": "https://www.youtube.com/watch?v=oVjc6Yb3aTI",
+    "reviews": [
+      {
+        "rate": 3.4,
+        "comment": "The pho was flavorful, but the service was a bit slow. Nice ambiance though!"
+      },
+      {
+        "rate": 1.5,
+        "comment": "Disappointed with the portion sizes for the price. The broth was decent but lacked depth."
+      },
+      {
+        "rate": 1.0,
+        "comment": "Waited too long for our food, and it arrived lukewarm. Not the best experience."
+      },
+      {
+        "rate": 2.0,
+        "comment": "The herbs were fresh, but the overall taste didn’t live up to the hype. Okay for a quick meal."
+      }
+    ]
+  },
+  {
+    "restaurantID": "RES002",
+    "name": "Mama's Italian Kitchen",
+    "address": "45 Le Loi, District 1",
+    "description": "Homestyle Italian cooking since 1985, offering classic pasta and pizza with love. Enjoy rich sauces, fresh ingredients, and a warm family atmosphere. A beloved spot for authentic Italian flavors in the city. Perfect for a cozy meal with friends or family. Located on Le Loi, it’s a taste of Italy in District 1.",
+    "menuIDList": ["FOOD2", "FOOD5", "FOOD10", "FOOD25"],
+    "imageString": "https://image-tc.galaxy.tf/wijpeg-4agje8fljbhe3ltxenfgqhvv8/restaurant-detail_page-image.jpg",
+    "rate": 2.6,
+    "reviewers": 72,
+    "visitors": [765, 432, 876, 345, 987, 543, 210],
+    "location": {
+      "latitude": 10.771936,
+      "longitude": 106.698721
+    },
+    "video": "https://www.youtube.com/watch?v=L9SnkGQfzLQ",
+    "reviews": [
+      {
+        "rate": 3.0,
+        "comment": "The pizza was decent, with a nice crust, but the sauce was a bit bland."
+      },
+      {
+        "rate": 2.5,
+        "comment": "Cozy atmosphere, but the pasta was overcooked. Friendly staff, though!"
+      },
+      {
+        "rate": 2.8,
+        "comment": "Loved the family vibe, but the wait time was too long for a simple meal."
+      },
+      {
+        "rate": 2.0,
+        "comment": "Expected more authentic Italian flavors. It was okay but not memorable."
+      }
+    ]
+  },
+  {
+    "restaurantID": "RES003",
+    "name": "Tokyo Sushi Bar",
+    "address": "89 Dong Khoi, District 1",
+    "description": "Premium sushi and Japanese specialties with fresh seafood and skilled chefs. Enjoy elegant dining with authentic flavors from Tokyo. Perfect for sushi lovers seeking a high-quality experience. Located on Dong Khoi, it offers a serene ambiance and exquisite dishes. A must-visit for Japanese cuisine enthusiasts.",
+    "menuIDList": ["FOOD3", "FOOD8", "FOOD15", "FOOD18", "FOOD20", "FOOD23"],
+    "imageString": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2015/04/zanmaisushi1-1024x768-1.jpg",
+    "rate": 3.1,
+    "reviewers": 19,
+    "visitors": [345, 678, 912, 456, 789, 123, 567],
+    "video": "https://www.youtube.com/watch?v=_vtlFgNnVAI",
+    "location": {
+      "latitude": 10.777042,
+      "longitude": 106.703011
+    },
+    "reviews": [
+      {
+        "rate": 3.5,
+        "comment": "Fresh sushi and beautiful presentation. A bit pricey but worth it for the quality."
+      },
+      {
+        "rate": 3.0,
+        "comment": "The sashimi was good, but the service felt rushed during peak hours."
+      },
+      {
+        "rate": 3.2,
+        "comment": "Loved the ambiance, but some rolls were underwhelming. Still a nice spot."
+      },
+      {
+        "rate": 2.8,
+        "comment": "Expected more variety in the menu. The tempura was excellent, though!"
+      }
+    ]
+  },
+  {
+    "restaurantID": "RES004",
+    "name": "Seoul BBQ House",
+    "address": "32 Bui Vien, District 1",
+    "description": "Korean barbecue and traditional dishes with sizzling meats and bold flavors. Enjoy an interactive dining experience with friends and family. Located on Bui Vien, it offers a vibrant atmosphere and authentic Korean cuisine. Perfect for meat lovers and cultural food explorers. A top spot in District 1.",
+    "menuIDList": ["FOOD4", "FOOD11", "FOOD13", "FOOD26"],
+    "imageString": "https://images.squarespace-cdn.com/content/v1/62bb3bd4bbba000276617e36/81e2cd56-9a68-42b7-8787-57d3d270cd94/IMG_9615.jpg",
+    "rate": 4.8,
+    "reviewers": 88,
+    "visitors": [876, 543, 210, 765, 432, 987, 654],
+    "location": {
+      "latitude": 10.767865,
+      "longitude": 106.693214
+    },
+    "video": "https://www.youtube.com/watch?v=N1ngxY8AkEI",
+    "reviews": [
+      {
+        "rate": 5.0,
+        "comment": "Amazing BBQ experience! The meats were tender, and the sides were delicious."
+      },
+      {
+        "rate": 4.8,
+        "comment": "Loved the interactive grilling and vibrant vibe. Staff were super attentive!"
+      },
+      {
+        "rate": 4.5,
+        "comment": "Great flavors, especially the bulgogi. A bit crowded, but worth the wait."
+      },
+      {
+        "rate": 4.7,
+        "comment": "Authentic Korean taste and fun atmosphere. Highly recommend for groups!"
+      },
+      {
+        "rate": 4.9,
+        "comment": "Best Korean BBQ in the city! Fresh ingredients and excellent service."
+      }
+    ]
+  },
+  {
+    "restaurantID": "RES005",
+    "name": "Bangkok Street Food",
+    "address": "76 Pasteur, District 3",
+    "description": "Authentic Thai street food experience with spicy curries and fresh ingredients. Enjoy vibrant flavors in a casual, lively setting. Located on Pasteur, it brings Bangkok’s street vibe to District 3. Perfect for adventurous eaters seeking bold tastes. A delightful culinary journey awaits you here.",
+    "menuIDList": ["FOOD6", "FOOD12", "FOOD21", "FOOD28"],
+    "imageString": "https://www.babaphuket.com/images/dining/best-thai-restaurants-food-phuket.jpg",
+    "rate": 5.0,
+    "reviewers": 93,
+    "visitors": [234, 567, 891, 345, 678, 912, 456],
+    "location": {
+      "latitude": 10.784312,
+      "longitude": 106.691445
+    },
+    "video": "https://www.youtube.com/watch?v=se9y1q1C1qw",
+    "reviews": [
+      {
+        "rate": 5.0,
+        "comment": "Incredible Thai flavors! The green curry was spicy and perfect."
+      },
+      {
+        "rate": 4.9,
+        "comment": "Loved the vibrant street food vibe. Tom yum was a highlight!"
+      },
+      {
+        "rate": 5.0,
+        "comment": "Fresh ingredients and bold tastes. Felt like I was in Bangkok!"
+      },
+      {
+        "rate": 4.8,
+        "comment": "Amazing pad thai and friendly staff. A must-try for Thai food lovers."
+      }
+    ]
+  },
+  {
+    "restaurantID": "RES006",
+    "name": "New York Diner",
+    "address": "101 Vo Thi Sau, District 3",
+    "description": "Classic American comfort food with burgers and milkshakes in a retro style. Enjoy hearty meals in a nostalgic diner atmosphere. Located on Vo Thi Sau, it’s a taste of New York in District 3. Perfect for a casual meal with friends. A fun dining experience awaits you.",
+    "menuIDList": ["FOOD7", "FOOD14", "FOOD22", "FOOD27"],
+    "imageString": "https://2ndamerican.com/wp-content/uploads/2024/10/2ndAmericanRestaraunt_Painting.jpg",
+    "rate": 0.8,
+    "reviewers": 27,
+    "visitors": [654, 321, 987, 543, 210, 876, 432],
+    "location": {
+      "latitude": 10.781456,
+      "longitude": 106.687921
+    },
+    "video": "https://www.youtube.com/shorts/0g8hqpgYbSM",
+    "reviews": [
+      {
+        "rate": 1.0,
+        "comment": "Burgers were greasy and overcooked. The milkshake was okay."
+      },
+      {
+        "rate": 0.5,
+        "comment": "Disappointing experience. Food was cold, and service was slow."
+      },
+      {
+        "rate": 1.2,
+        "comment": "The retro vibe is fun, but the food quality needs improvement."
+      }
+    ]
+  },
+  {
+    "restaurantID": "RES007",
+    "name": "Parisian Bistro",
+    "address": "9 Le Thanh Ton, District 1",
+    "description": "French cuisine in an elegant setting with exquisite pastries and wines. Enjoy a romantic dinner or a sophisticated lunch. Located on Le Thanh Ton, it offers a taste of Paris in District 1. Perfect for special occasions or fine dining. A charming escape awaits you here.",
+    "menuIDList": ["FOOD16", "FOOD29"],
+    "imageString": "https://thefrenchmagnoliacooks.com/wp-content/uploads/2019/07/Le-Train-Bleu-Paris-The-French-Magnolia-960x675.jpg",
+    "rate": 4.0,
+    "reviewers": 61,
+    "visitors": [789, 123, 456, 789, 123, 567, 891],
+    "location": {
+      "latitude": 10.773899,
+      "longitude": 106.704672
+    },
+    "video": "https://www.youtube.com/watch?v=vW1gVfBdgGw",
+    "reviews": [
+      {
+        "rate": 4.2,
+        "comment": "Wonderful French dishes and great wine selection. Perfect for a date night."
+      },
+      {
+        "rate": 3.8,
+        "comment": "The pastries were divine, but the main course was slightly overpriced."
+      },
+      {
+        "rate": 4.0,
+        "comment": "Elegant setting and delicious food. Service was a bit slow but friendly."
+      },
+      {
+        "rate": 4.5,
+        "comment": "Loved the ambiance and the creme brulee. A true taste of Paris!"
+      }
+    ]
+  },
+  {
+    "restaurantID": "RES008",
+    "name": "Saigon Fusion",
+    "address": "56 Nguyen Du, District 1",
+    "description": "Modern Vietnamese fusion cuisine with creative twists on classic dishes. Enjoy unique flavors in a stylish, contemporary setting. Located on Nguyen Du, it blends tradition with innovation. Perfect for foodies seeking something new. A culinary adventure awaits in District 1.",
+    "menuIDList": ["FOOD1", "FOOD9", "FOOD17", "FOOD24"],
+    "imageString": "https://www.swissotel.com/assets/0/92/2119/6442451096/6442451139/6442451141/6442451933/228d18e7-a32f-4577-8a5c-ecf5ad2f96a0.jpg",
+    "rate": 3.2,
+    "reviewers": 34,
+    "visitors": [321, 654, 987, 321, 654, 987, 321],
+    "location": {
+      "latitude": 10.769845,
+      "longitude": 106.695183
+    },
+    "video": "https://www.youtube.com/watch?v=2mVNu0UHfkA",
+    "reviews": [
+      {
+        "rate": 3.5,
+        "comment": "Creative dishes with a modern twist. The pho was unique but good!"
+      },
+      {
+        "rate": 3.0,
+        "comment": "Interesting fusion flavors, but some dishes were hit or miss."
+      },
+      {
+        "rate": 3.2,
+        "comment": "Stylish decor, but the food didn’t fully live up to expectations."
+      },
+      {
+        "rate": 3.8,
+        "comment": "Loved the creativity in the menu. Great spot for something different."
+      }
+    ]
+  },
+  {
+    "restaurantID": "RES009",
+    "name": "Ramen Ichiban",
+    "address": "34 Tran Hung Dao, District 5",
+    "description": "Specializing in authentic Japanese ramen with rich broths and fresh noodles. Enjoy a warm bowl in a cozy, traditional setting. Located on Tran Hung Dao, it brings Tokyo’s ramen culture to District 5. Perfect for noodle lovers seeking depth of flavor. A delightful dining option.",
+    "menuIDList": ["FOOD8", "FOOD18", "FOOD20"],
+    "imageString": "https://cdn.sortiraparis.com/images/80/100785/833885-kiwamiya-restaurant-japonais-ramen.jpg",
+    "rate": 4.2,
+    "reviewers": 50,
+    "visitors": [567, 891, 234, 567, 891, 234, 567],
+    "location": {
+      "latitude": 10.754321,
+      "longitude": 106.669872
+    },
+    "video": "https://www.youtube.com/watch?v=lp5XlUvGVNk&t=197s",
+    "reviews": [
+      {
+        "rate": 4.5,
+        "comment": "The tonkotsu ramen was rich and flavorful. Cozy spot, great service!"
+      },
+      {
+        "rate": 4.0,
+        "comment": "Really enjoyed the noodles, but the broth could be hotter."
+      },
+      {
+        "rate": 4.3,
+        "comment": "Authentic ramen experience. The gyoza was a great side dish!"
+      },
+      {
+        "rate": 4.2,
+        "comment": "Loved the cozy vibe and tasty broth. Will definitely return."
+      }
+    ]
+  },
+  {
+    "restaurantID": "RES010",
+    "name": "Dessert Heaven",
+    "address": "22 Ly Tu Trong, District 1",
+    "description": "International desserts and sweet treats with a variety of cakes and pastries. Enjoy a delightful indulgence in a charming setting. Located on Ly Tu Trong, it’s a paradise for dessert lovers. Perfect for a sweet escape or a special treat. A must-visit in District 1.",
+    "menuIDList": ["FOOD5", "FOOD12", "FOOD15", "FOOD22", "FOOD26", "FOOD30"],
+    "imageString": "https://skynext.vn/wp-content/uploads/2021/09/foody-mobile-aroi-jpg-307-636029872058374273.jpg",
+    "rate": 2.9,
+    "reviewers": 15,
+    "visitors": [432, 765, 109, 432, 765, 109, 432],
+    "location": {
+      "latitude": 10.772156,
+      "longitude": 106.700982
+    },
+    "video": "https://www.youtube.com/shorts/yIG_prp2Yuc",
+    "reviews": [
+      {
+        "rate": 3.0,
+        "comment": "The cakes were tasty, but the selection was smaller than expected."
+      },
+      {
+        "rate": 2.8,
+        "comment": "Nice desserts, but the service was slow during my visit."
+      },
+      {
+        "rate": 3.2,
+        "comment": "Loved the chocolate tart! Cute place, but a bit pricey."
+      },
+      {
+        "rate": 2.5,
+        "comment": "Pastries were okay, but nothing stood out as exceptional."
+      }
+    ]
+  }
+]
